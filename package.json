@@ -1,0 +1,14 @@
+{
+  "name": "trivia-jinan",
+  "version": "1.0.0",
+  "private": true,
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build:questions": "node scripts/build-questions.mjs",
+    "validate:questions": "node scripts/validate-questions.mjs",
+    "import:opentdb": "node scripts/import-opentdb.mjs",
+    "check": "npm run build:questions && npm run validate:questions"
+  }
+}
